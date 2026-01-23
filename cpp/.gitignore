@@ -1,0 +1,14 @@
+# C++ build outputs
+output/
+*.o
+*.d
+main
+main.exe
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
